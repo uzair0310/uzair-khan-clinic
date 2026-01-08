@@ -1,0 +1,476 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Modern clinic website offering quality healthcare services">
+    <title>Uzair Khan Clinic - Your Trusted Health Partner</title>
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Open+Sans:wght@400;600&display=swap" rel="stylesheet">
+    
+    <!-- Font Awesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- Stylesheet -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Navigation Bar -->
+    <nav class="navbar" id="navbar">
+        <div class="container">
+            <div class="nav-wrapper">
+                <div class="logo">
+                    <i class="fas fa-heartbeat"></i>
+                    <span>Uzair Khan Clinic</span>
+                </div>
+                <ul class="nav-menu" id="navMenu">
+                    <li><a href="#home" class="nav-link">Home</a></li>
+                    <li><a href="#about" class="nav-link">About</a></li>
+                    <li><a href="#services" class="nav-link">Services</a></li>
+                    <li><a href="#doctors" class="nav-link">Doctors</a></li>
+                    <li><a href="#appointment" class="nav-link">Appointment</a></li>
+                    <li><a href="#contact" class="nav-link">Contact</a></li>
+                </ul>
+                <div class="hamburger" id="hamburger">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <div class="hero-background-images">
+            <div class="hero-bg-image" style="background-image: url('https://images.unsplash.com/photo-1576091160399-112ba8d25d1f?w=1920&h=1080&fit=crop');"></div>
+            <div class="hero-bg-image" style="background-image: url('https://images.unsplash.com/photo-1576678927484-cc907957088c?w=1920&h=1080&fit=crop');"></div>
+            <div class="hero-bg-image" style="background-image: url('https://images.unsplash.com/photo-1551190822-a9333d879b1f?w=1920&h=1080&fit=crop');"></div>
+            <div class="hero-bg-image" style="background-image: url('https://images.unsplash.com/photo-1576091160550-2173dba999ef?w=1920&h=1080&fit=crop');"></div>
+        </div>
+        <div class="hero-overlay"></div>
+        <div class="container">
+            <div class="hero-content">
+                <h1 class="hero-title fade-in">Your Health, Our Priority</h1>
+                <p class="hero-subtitle fade-in">Providing exceptional healthcare services with compassion and excellence</p>
+                <a href="#appointment" class="btn btn-primary fade-in">Book Appointment</a>
+            </div>
+        </div>
+        <div class="hero-shapes">
+            <div class="shape shape-1"></div>
+            <div class="shape shape-2"></div>
+            <div class="shape shape-3"></div>
+        </div>
+    </section>
+
+    <!-- About Us Section -->
+    <section class="about" id="about">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">About Us</h2>
+                <p class="section-subtitle">Dedicated to your health and well-being</p>
+            </div>
+            <div class="about-content">
+                <div class="about-text">
+                    <h3>Welcome to Uzair Khan Clinic</h3>
+                    <p>For over 25 years, Uzair Khan Clinic has been at the forefront of providing comprehensive, patient-centered medical care. We combine cutting-edge medical technology with compassionate healthcare professionals to deliver exceptional treatment and care.</p>
+                    <p>Our mission is to improve the health and quality of life for our patients through accessible, high-quality healthcare services. We believe in treating each patient with dignity, respect, and personalized attention.</p>
+                    <div class="about-stats">
+                        <div class="stat-item">
+                            <div class="stat-number">25+</div>
+                            <div class="stat-label">Years of Experience</div>
+                        </div>
+                        <div class="stat-item">
+                            <div class="stat-number">50+</div>
+                            <div class="stat-label">Expert Doctors</div>
+                        </div>
+                        <div class="stat-item">
+                            <div class="stat-number">100K+</div>
+                            <div class="stat-label">Happy Patients</div>
+                        </div>
+                    </div>
+                </div>
+                <div class="about-image">
+                    <div class="about-images-grid">
+                        <div class="about-img-item">
+                            <img src="https://images.unsplash.com/photo-1551190822-a9333d879b1f?w=400&h=300&fit=crop" alt="Clinic Interior">
+                        </div>
+                        <div class="about-img-item">
+                            <img src="/images/Dental-Clinic-.webp" alt="Clinic Interior">
+                        </div>
+                        <div class="about-img-item">
+                            <img src="https://images.unsplash.com/photo-1586773860418-d37222d8fce3?w=400&h=300&fit=crop" alt="Clinic Interior">
+                        </div>
+                        <div class="about-img-item">
+                            <img src="https://images.unsplash.com/photo-1519494026892-80bbd2d6fd0d?w=400&h=300&fit=crop" alt="Clinic Interior">
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section class="services" id="services">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Our Services</h2>
+                <p class="section-subtitle">Comprehensive healthcare services for all your needs</p>
+            </div>
+            <div class="services-grid">
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-stethoscope"></i>
+                    </div>
+                    <h3>General Checkup</h3>
+                    <p>Comprehensive health assessments and preventive care to keep you in optimal health throughout your life.</p>
+                    <div class="service-doctor">Checked by <strong>Dr. Uzair Khan</strong></div>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-tooth"></i>
+                    </div>
+                    <h3>Dental Care</h3>
+                    <p>Complete dental services including cleanings, fillings, root canals, and cosmetic dentistry procedures.</p>
+                    <div class="service-doctor">Checked by <strong>Dr. Saqlain Abbas</strong></div>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-baby"></i>
+                    </div>
+                    <h3>Pediatrics</h3>
+                    <p>Specialized care for infants, children, and adolescents with a focus on growth, development, and wellness.</p>
+                    <div class="service-doctor">Checked by <strong>Dr. Abu Bakar</strong></div>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-heartbeat"></i>
+                    </div>
+                    <h3>Cardiology</h3>
+                    <p>Advanced cardiac care including diagnostic tests, treatment, and preventive measures for heart health.</p>
+                    <div class="service-doctor">Checked by <strong>Dr. Tasawar Ali</strong></div>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-vial"></i>
+                    </div>
+                    <h3>Laboratory</h3>
+                    <p>State-of-the-art diagnostic laboratory services with accurate and timely test results for precise diagnosis.</p>
+                    <div class="service-doctor">Checked by <strong>Dr. Shahzaib Ali</strong></div>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-x-ray"></i>
+                    </div>
+                    <h3>Radiology</h3>
+                    <p>Advanced imaging services including X-rays, CT scans, MRI, and ultrasound for accurate diagnosis.</p>
+                    <div class="service-doctor">Checked by <strong>Dr. Shoaib Majeed</strong></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Doctors Section -->
+    <section class="doctors" id="doctors">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Our Doctors</h2>
+                <p class="section-subtitle">Meet our experienced and caring medical professionals</p>
+            </div>
+            <div class="doctors-grid">
+                <div class="doctor-card">
+                    <div class="doctor-image">
+                        <img src="images/Dr uzair khan .jpeg" alt="Dr. Uzair Khan">
+                    </div>
+                    <div class="doctor-info">
+                        <h3>Dr. Uzair Khan</h3>
+                        <p class="doctor-specialty">General Practitioner</p>
+                        <p class="doctor-experience">15 years experience</p>
+                        <div class="doctor-social">
+                            <a href="#"><i class="fab fa-linkedin"></i></a>
+                            <a href="#"><i class="fab fa-twitter"></i></a>
+                        </div>
+                    </div>
+                </div>
+                <div class="doctor-card">
+                    <div class="doctor-image">
+                        <img src="images/Dr saqlain abbas.jpeg" alt="Dr. Saqlain Abbas">
+                    </div>
+                    <div class="doctor-info">
+                        <h3>Dr. Saqlain Abbas</h3>
+                        <p class="doctor-specialty">Dentist</p>
+                        <p class="doctor-experience">12 years experience</p>
+                        <div class="doctor-social">
+                            <a href="#"><i class="fab fa-linkedin"></i></a>
+                            <a href="#"><i class="fab fa-twitter"></i></a>
+                        </div>
+                    </div>
+                </div>
+                <div class="doctor-card">
+                    <div class="doctor-image">
+                        <img src="images/Dr Abu bakar.jpeg" alt="Dr. Abu Bakar">
+                    </div>
+                    <div class="doctor-info">
+                        <h3>Dr. Abu Bakar</h3>
+                        <p class="doctor-specialty">Pediatrician</p>
+                        <p class="doctor-experience">14 years experience</p>
+                        <div class="doctor-social">
+                            <a href="#"><i class="fab fa-linkedin"></i></a>
+                            <a href="#"><i class="fab fa-twitter"></i></a>
+                        </div>
+                    </div>
+                </div>
+                <div class="doctor-card">
+                    <div class="doctor-image">
+                        <img src="images/Dr tasawar ali.jpeg" alt="Dr. Tasawar Ali">
+                    </div>
+                    <div class="doctor-info">
+                        <h3>Dr. Tasawar Ali</h3>
+                        <p class="doctor-specialty">Cardiologist</p>
+                        <p class="doctor-experience">16 years experience</p>
+                        <div class="doctor-social">
+                            <a href="#"><i class="fab fa-linkedin"></i></a>
+                            <a href="#"><i class="fab fa-twitter"></i></a>
+                        </div>
+                    </div>
+                </div>
+                <div class="doctor-card">
+                    <div class="doctor-image">
+                        <img src="images/Dr Shahzaib.jpeg" alt="Dr. Shahzaib Ali">
+                    </div>
+                    <div class="doctor-info">
+                        <h3>Dr. Shahzaib Ali</h3>
+                        <p class="doctor-specialty">Laboratory Specialist</p>
+                        <p class="doctor-experience">13 years experience</p>
+                        <div class="doctor-social">
+                            <a href="#"><i class="fab fa-linkedin"></i></a>
+                            <a href="#"><i class="fab fa-twitter"></i></a>
+                        </div>
+                    </div>
+                </div>
+                <div class="doctor-card">
+                    <div class="doctor-image">
+                        <img src="images/Dr sohaib majeed.jpeg" alt="Dr. Shoaib Majeed">
+                    </div>
+                    <div class="doctor-info">
+                        <h3>Dr. Shoaib Majeed</h3>
+                        <p class="doctor-specialty">Radiologist</p>
+                        <p class="doctor-experience">14 years experience</p>
+                        <div class="doctor-social">
+                            <a href="#"><i class="fab fa-linkedin"></i></a>
+                            <a href="#"><i class="fab fa-twitter"></i></a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Appointment Booking Section -->
+    <section class="appointment" id="appointment">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Book an Appointment</h2>
+                <p class="section-subtitle">Schedule your visit with our medical professionals</p>
+            </div>
+            <div class="appointment-wrapper">
+                <form class="appointment-form" id="appointmentForm">
+                    <div class="form-group">
+                        <label for="name">Full Name *</label>
+                        <input type="text" id="name" name="name" required>
+                        <span class="error-message" id="nameError"></span>
+                    </div>
+                    <div class="form-group">
+                        <label for="email">Email Address *</label>
+                        <input type="email" id="email" name="email" required>
+                        <span class="error-message" id="emailError"></span>
+                    </div>
+                    <div class="form-group">
+                        <label for="phone">Phone Number *</label>
+                        <input type="tel" id="phone" name="phone" required>
+                        <span class="error-message" id="phoneError"></span>
+                    </div>
+                    <div class="form-group">
+                        <label for="date">Preferred Date *</label>
+                        <input type="date" id="date" name="date" required>
+                        <span class="error-message" id="dateError"></span>
+                    </div>
+                    <div class="form-group">
+                        <label for="department">Department *</label>
+                        <select id="department" name="department" required>
+                            <option value="">Select Department</option>
+                            <option value="general">General Checkup</option>
+                            <option value="dental">Dental Care</option>
+                            <option value="pediatrics">Pediatrics</option>
+                            <option value="cardiology">Cardiology</option>
+                            <option value="laboratory">Laboratory</option>
+                            <option value="radiology">Radiology</option>
+                        </select>
+                        <span class="error-message" id="departmentError"></span>
+                    </div>
+                    <div class="form-group">
+                        <label for="message">Additional Message</label>
+                        <textarea id="message" name="message" rows="4"></textarea>
+                    </div>
+                    <button type="submit" class="btn btn-primary btn-block">Book Appointment</button>
+                    <div class="success-message" id="successMessage"></div>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="contact" id="contact">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Contact Us</h2>
+                <p class="section-subtitle">Get in touch with us for any inquiries</p>
+            </div>
+            <div class="contact-wrapper">
+                <div class="contact-info">
+                    <div class="contact-item">
+                        <div class="contact-icon">
+                            <i class="fas fa-map-marker-alt"></i>
+                        </div>
+                        <div class="contact-details">
+                            <h3>Address</h3>
+                            <p>Lahore Leads University<br>DHA Phase 5, Lahore<br>Pakistan</p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <div class="contact-icon">
+                            <i class="fas fa-phone"></i>
+                        </div>
+                        <div class="contact-details">
+                            <h3>Phone</h3>
+                            <p>+1 (555) 123-4567<br>+1 (555) 123-4568</p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <div class="contact-icon">
+                            <i class="fas fa-envelope"></i>
+                        </div>
+                        <div class="contact-details">
+                            <h3>Email</h3>
+                            <p>info@healthcareclinic.com<br>appointments@healthcareclinic.com</p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <div class="contact-icon">
+                            <i class="fas fa-clock"></i>
+                        </div>
+                        <div class="contact-details">
+                            <h3>Working Hours</h3>
+                            <p>Monday - Friday: 8:00 AM - 6:00 PM<br>Saturday: 9:00 AM - 4:00 PM<br>Sunday: Closed</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="contact-form-wrapper">
+                    <form class="contact-form" id="contactForm">
+                        <div class="form-group">
+                            <label for="contactName">Your Name *</label>
+                            <input type="text" id="contactName" name="contactName" required>
+                            <span class="error-message" id="contactNameError"></span>
+                        </div>
+                        <div class="form-group">
+                            <label for="contactEmail">Your Email *</label>
+                            <input type="email" id="contactEmail" name="contactEmail" required>
+                            <span class="error-message" id="contactEmailError"></span>
+                        </div>
+                        <div class="form-group">
+                            <label for="contactSubject">Subject *</label>
+                            <input type="text" id="contactSubject" name="contactSubject" required>
+                            <span class="error-message" id="contactSubjectError"></span>
+                        </div>
+                        <div class="form-group">
+                            <label for="contactMessage">Your Message *</label>
+                            <textarea id="contactMessage" name="contactMessage" rows="5" required></textarea>
+                            <span class="error-message" id="contactMessageError"></span>
+                        </div>
+                        <button type="submit" class="btn btn-primary btn-block">Send Message</button>
+                        <div class="success-message" id="contactSuccessMessage"></div>
+                    </form>
+                </div>
+            </div>
+            <div class="map-wrapper">
+                <iframe 
+                    src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3404.5!2d74.3587!3d31.5204!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x39190483e58107d9%3A0x23b86217e9bdb4d2!2sLahore%20Leads%20University!5e0!3m2!1sen!2spk!4v1699123456789!5m2!1sen!2spk" 
+                    width="100%" 
+                    height="450" 
+                    style="border:0;" 
+                    allowfullscreen="" 
+                    loading="lazy" 
+                    referrerpolicy="no-referrer-when-downgrade"
+                    title="Lahore Leads University, DHA Phase 5, Lahore, Pakistan">
+                </iframe>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <div class="footer-logo">
+                        <i class="fas fa-heartbeat"></i>
+                        <span>Uzair Khan Clinic</span>
+                    </div>
+                    <p>Providing exceptional healthcare services with compassion and excellence for over 25 years.</p>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-facebook"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-linkedin"></i></a>
+                    </div>
+                </div>
+                <div class="footer-section">
+                    <h3>Quick Links</h3>
+                    <ul class="footer-links">
+                        <li><a href="#home">Home</a></li>
+                        <li><a href="#about">About Us</a></li>
+                        <li><a href="#services">Services</a></li>
+                        <li><a href="#doctors">Doctors</a></li>
+                        <li><a href="#appointment">Appointment</a></li>
+                        <li><a href="#contact">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h3>Services</h3>
+                    <ul class="footer-links">
+                        <li><a href="#services">General Checkup</a></li>
+                        <li><a href="#services">Dental Care</a></li>
+                        <li><a href="#services">Pediatrics</a></li>
+                        <li><a href="#services">Cardiology</a></li>
+                        <li><a href="#services">Laboratory</a></li>
+                        <li><a href="#services">Radiology</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h3>Contact Info</h3>
+                    <ul class="footer-contact">
+                        <li><i class="fas fa-map-marker-alt"></i> Lahore Leads University, DHA Phase 5, Lahore, Pakistan</li>
+                        <li><i class="fas fa-phone"></i> +92 (300) 123-4567</li>
+                        <li><i class="fas fa-envelope"></i> info@uzairkhanclinic.com</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 Uzair Khan Clinic. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Scroll to Top Button -->
+    <button class="scroll-top" id="scrollTop" aria-label="Scroll to top">
+        <i class="fas fa-arrow-up"></i>
+    </button>
+
+    <!-- JavaScript -->
+    <script src="script.js"></script>
+</body>
+</html>
+
